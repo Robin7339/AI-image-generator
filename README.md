@@ -239,16 +239,7 @@ If CLIP fails to load, quality validation will be disabled automatically. Genera
 
 *Tested on: RTX 3080, i7-12700K*
 
-## 🤝 Contributing
 
-Contributions welcome! Areas for improvement:
-
-- [ ] ControlNet integration for precise control
-- [ ] LoRA model support for custom styles
-- [ ] Batch generation capability
-- [ ] Image-to-image editing
-- [ ] Inpainting support
-- [ ] API endpoint for programmatic access
 
 ## 📝 License
 
@@ -264,11 +255,11 @@ MIT License - feel free to use for personal or commercial projects
 ## 📧 Contact
 
 For questions or collaboration:
-- GitHub Issues: [Create an issue]
-- Email: your-email@example.com
+- Email: graphicssmart12@gmail.com
 
 ---
 
 **⭐ If you find this useful, please star the repository!**
 
 **Made with ❤️ using SDXL, PyTorch, and Gradio**
+

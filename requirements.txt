@@ -1,0 +1,25 @@
+# AI Image Generator - Requirements
+
+# Core Dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+diffusers>=0.25.0
+transformers>=4.35.0
+accelerate>=0.25.0
+safetensors>=0.4.0
+
+# UI Framework
+gradio>=4.0.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Utilities
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Optional: For faster inference
+xformers>=0.0.22; platform_system != "Windows"
+
+# Note: xformers may require specific CUDA versions
+# If you encounter issues, you can remove this line
